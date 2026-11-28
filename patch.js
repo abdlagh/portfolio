@@ -289,24 +289,20 @@
       });
     }
 
-    /* Experience bullets */
-    Array.prototype.forEach.call(document.querySelectorAll('.pf-exp-item'), function (item) {
-      var org = item.querySelector('.pf-exp-org');
+    /* Experience bullets (match by stable item order, language-independent) */
+    Array.prototype.forEach.call(document.querySelectorAll('.pf-exp-item'), function (item, idx) {
       var ul = item.querySelector('ul');
-      if (!org || !ul) return;
-      var orgTxt = org.textContent;
-      EXPADD.forEach(function (grp) {
-        if (orgTxt.indexOf(grp.org) === -1) return;
-        grp.items.forEach(function (b, i) {
-          var li = ul.querySelector('.pf-add-li[data-i="' + i + '"]');
-          if (!li) {
-            li = document.createElement('li');
-            li.className = 'pf-add-li';
-            li.setAttribute('data-i', i);
-            ul.appendChild(li);
-          }
-          setText(li, ar ? b.ar : b.en);
-        });
+      var grp = EXPADD[idx];
+      if (!ul || !grp) return;
+      grp.items.forEach(function (b, i) {
+        var li = ul.querySelector('.pf-add-li[data-i="' + i + '"]');
+        if (!li) {
+          li = document.createElement('li');
+          li.className = 'pf-add-li';
+          li.setAttribute('data-i', i);
+          ul.appendChild(li);
+        }
+        setText(li, ar ? b.ar : b.en);
       });
     });
 
