@@ -7,6 +7,9 @@
 <meta name="description" content="Interactive architecture portfolio of Abdallah Ghazy, senior architect in Riyadh: projects, certificates, services and CV.">
 <style>html,body,#root{position:static!important;height:auto!important;overflow:visible!important;overflow-x:clip!important;overscroll-behavior:auto!important}</style>
 <script>
+window.__errs = [];
+window.onerror = function (m, s, l, c) { window.__errs.push(m + ' @' + (s || '').split('/').pop() + ':' + l + ':' + c); };
+window.addEventListener('unhandledrejection', function (e) { window.__errs.push('rej: ' + (e.reason && (e.reason.message || e.reason))); });
 window.instinctFile = Object.freeze({
   initialRoute: decodeURIComponent(location.hash.slice(1) || '/'),
   route: function () {},
