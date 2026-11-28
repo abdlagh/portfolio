@@ -300,9 +300,10 @@
           li = document.createElement('li');
           li.className = 'pf-add-li';
           li.setAttribute('data-i', i);
-          ul.appendChild(li);
         }
         setText(li, ar ? b.ar : b.en);
+        /* keep our bullets after the bundle's own, self-healing on re-renders */
+        if (ul.lastElementChild !== li) ul.appendChild(li);
       });
     });
 
