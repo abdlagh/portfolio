@@ -257,7 +257,7 @@
       if (rule && !rule.querySelector('.pf-dim')) {
         var d = document.createElement('span');
         d.className = 'pf-dim';
-        d.textContent = 'DWG ' + String(i + 1).padStart(2, '0') + ' / 06';
+        d.textContent = 'DWG ' + String(i + 1).padStart(2, '0') + ' / ' + String(heads.length).padStart(2, '0');
         rule.appendChild(d);
       }
     });
