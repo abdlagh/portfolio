@@ -126,6 +126,7 @@
     try {
       audio = new Audio(SOUND_SRC);
       window.__pfAudio = audio;
+      audio.loop = true;
       audio.volume = 0.6;
       var p = audio.play();
       if (p && p.catch) p.catch(function () { played = false; });
@@ -145,6 +146,7 @@
     muted = !muted;
     try { localStorage.setItem('pf-sound', muted ? 'off' : 'on'); } catch (err) {}
     if (muted && audio) { try { audio.pause(); audio.currentTime = 0; } catch (err) {} }
+    if (!muted && audio && audio.paused) { try { var rp = audio.play(); if (rp && rp.catch) rp.catch(function () {}); } catch (err) {} }
     paintSnd();
   });
 
@@ -286,15 +288,9 @@
         rule.appendChild(d);
       }
     });
-    /* project sheet numbers */
-    var cards = document.querySelectorAll('.pf-pcard');
-    Array.prototype.forEach.call(cards, function (c, i) {
-      if (!c.querySelector('.pf-sheet')) {
-        var s = document.createElement('span');
-        s.className = 'pf-sheet';
-        s.textContent = 'A-' + (101 + i);
-        c.appendChild(s);
-      }
+    /* project sheet-number badges removed per owner request */
+    Array.prototype.forEach.call(document.querySelectorAll('.pf-sheet'), function (el) {
+      el.remove();
     });
   }
 
