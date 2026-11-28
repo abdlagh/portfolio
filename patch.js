@@ -371,7 +371,7 @@
   function boot() {
     var root = document.getElementById('root');
     if (!root) return;
-    new MutationObserver(schedule).observe(root, { childList: true, subtree: true });
+    new MutationObserver(schedule).observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['dir'] });
     apply(isAr());
   }
 
