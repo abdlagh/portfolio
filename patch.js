@@ -365,13 +365,13 @@
     setTimeout(function () {
       queued = false;
       try { apply(isAr()); } catch (e) { /* keep the page safe */ }
-    }, 50);
+    }, 120);
   }
 
   function boot() {
     var root = document.getElementById('root');
     if (!root) return;
-    new MutationObserver(schedule).observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['dir'] });
+    new MutationObserver(schedule).observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['dir'], characterData: true });
     apply(isAr());
   }
 
