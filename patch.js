@@ -197,6 +197,10 @@
     {
       en: 'Earlier in Egypt, I designed 10 residential and commercial units in Madinaty and the exterior elevations of a pharmaceutical factory in Badr City, and delivered interior and exterior design for more than 15 private clients — work that built the cost-estimation and material-selection discipline behind my documented savings today.',
       ar: 'وفي وقت سابق بمصر صممت ١٠ وحدات سكنية وتجارية في مدينتي وواجهات مصنع أدوية في مدينة بدر، ونفذت تصميمًا داخليًا وخارجيًا لأكثر من ١٥ عميلًا خاصًا — خبرات بنت انضباط تقدير التكاليف واختيار المواد الذي يقف وراء الوفورات الموثقة اليوم.'
+    },
+    {
+      en: 'At Al-Abood Group in Riyadh, I lead the architectural works for 316 villas in Fursan District, and I am responsible for delivering Block 5, which comprises 34 villas, with documented savings of close to SAR 500,000 achieved through reviewing change orders and improving materials.',
+      ar: 'في مجموعة العبود بالرياض، أقود الأعمال المعمارية لعدد ٣١٦ فيلا في ضاحية الفرسان، وأنا مسؤول عن تنفيذ البلوك الخامس الذي يضم ٣٤ فيلا، مع توفير موثّق يقارب ٥٠٠ ألف ريال تحقّق من خلال مراجعة أوامر التغيير وتحسين المواد.'
     }
   ];
 
