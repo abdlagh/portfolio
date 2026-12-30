@@ -597,7 +597,7 @@
       if (im2 && im2.getAttribute('src') !== np.imgs[0]) { im2.removeAttribute('srcset'); im2.setAttribute('src', np.imgs[0]); }
       var n = np.imgs.length;
       var bd2 = card.querySelector('.pf-count');
-      if (bd2) setText(bd2, ar ? (n + ' \u0635\u0648\u0631') : (n + (n === 1 ? ' image' : ' images')));
+      if (bd2) setText(bd2, ar ? (n === 1 ? '\u0635\u0648\u0631\u0629 \u0648\u0627\u062D\u062F\u0629' : (n + ' \u0635\u0648\u0631')) : (n + (n === 1 ? ' image' : ' images')));
       setText(card.querySelector('.pf-cat'), ar ? np.catAr : np.catEn);
       setText(card.querySelector('.pf-info h4'), ar ? np.tAr : np.tEn);
       setText(card.querySelector('.pf-info p:not(.pf-prole)'), ar ? np.dAr : np.dEn);
