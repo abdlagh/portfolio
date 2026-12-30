@@ -144,7 +144,7 @@
     e.stopPropagation();
     muted = !muted;
     try { localStorage.setItem('pf-sound', muted ? 'off' : 'on'); } catch (err) {}
-    if (muted && audio) { try { audio.pause(); audio.currentTime = 0; } catch (err) {} }
+    if (muted && audio) { try { audio.pause(); } catch (err) {} }
     if (!muted && audio && audio.paused) { try { var rp = audio.play(); if (rp && rp.catch) rp.catch(function () {}); } catch (err) {} }
     paintSnd();
   });
