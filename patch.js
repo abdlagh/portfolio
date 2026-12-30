@@ -222,7 +222,8 @@
   ];
 
   var ROLES = [
-    { tEn: 'FURSAN Residential Complex', tAr: 'مجمع الفرسان السكني',
+    { tEn: 'Tilal Houses \u2014 Fursan Project', tAr: '\u0645\u0634\u0631\u0648\u0639 \u0628\u064A\u0648\u062A \u062A\u0644\u0627\u0644-\u0627\u0644\u0641\u0631\u0633\u0627\u0646',
+      oldEn: 'FURSAN Residential Complex', oldAr: '\u0645\u062C\u0645\u0639 \u0627\u0644\u0641\u0631\u0633\u0627\u0646 \u0627\u0644\u0633\u0643\u0646\u064A',
       en: 'Sole owner of the Block 5 architectural package (34 villas, ~22M SAR) from shop drawings to handover; BOQ and cost control across the development; material approvals; coordination of 150–200 personnel; NHC-compliant delivery.',
       ar: 'المالك الوحيد للحزمة المعمارية للبلوك الخامس (٣٤ فيلا بنحو ٢٢ مليون ريال) من الرسومات التنفيذية حتى التسليم؛ حصر الكميات وضبط التكاليف على مستوى المشروع؛ اعتمادات المواد؛ تنسيق ١٥٠–٢٠٠ فرد؛ وتسليم وفق متطلبات الشركة الوطنية للإسكان.' },
     { tEn: 'Mockup Villa — Fursan Project', tAr: 'فيلا نموذجية — مشروع الفرسان',
@@ -371,7 +372,7 @@
       if (!h) return;
       var title = h.textContent.trim();
       ROLES.forEach(function (r) {
-        if (title !== r.tEn && title !== r.tAr) return;
+        if (title !== r.tEn && title !== r.tAr && title !== r.oldEn && title !== r.oldAr) return;
         var p = card.querySelector('.pf-prole');
         if (!p) {
           p = document.createElement('p');
@@ -386,7 +387,7 @@
         setText(p.querySelector('b'), ar ? 'دوري: ' : 'My role: ');
         setText(p.childNodes[1], ar ? r.ar : r.en);
         /* owner-supplied total scale: whole Fursan complex is 316 villas; his own package (Block 5, 34 villas) stays in the role line */
-        if (r.tEn === 'FURSAN Residential Complex') {
+        if (r.tEn === FURSAN.tEn) {
           var desc = card.querySelector('.pf-info p:not(.pf-prole)');
           setText(desc, ar
             ? 'مجمع سكني ضخم يضم ٣١٦ فيلا، بتصميم معماري شامل وإشراف كامل على الموقع.'
@@ -394,6 +395,74 @@
         }
       });
     });
+
+    /* Featured projects: Tilal Houses (Fursan) first in the grid, and the app
+       cards kept after every project card. */
+    var pgrid = document.querySelector('.pf-pgrid');
+    if (pgrid) {
+      Array.prototype.forEach.call(pgrid.querySelectorAll('.pf-pcard'), function (c) {
+        var h = c.querySelector('.pf-info h4');
+        var t = h ? h.textContent.trim() : '';
+        if (c.getAttribute('data-k') === 'trax') { if (c.style.order !== '0') c.style.order = '0'; return; }
+        if (t === FURSAN.tEn || t === FURSAN.tAr || t === FURSAN.oldEn || t === FURSAN.oldAr) {
+          if (c.style.order !== '-1') c.style.order = '-1';
+          setText(h, ar ? FURSAN.tAr : FURSAN.tEn);
+        } else if (t.indexOf('Alrasd') === 0 || t.indexOf('\u0631\u0635\u062F') === 0 ||
+                   t.indexOf('Jinaey') === 0 || t.indexOf('\u062C\u0646\u0627\u0626\u064A') === 0) {
+          if (c.style.order !== '2') c.style.order = '2';
+        }
+      });
+    }
+
+    /* TRAX card - the owner's own brand, described as a personal side project,
+       placed immediately before the Alrasd card. */
+    var FURSAN = {
+      tEn: 'Tilal Houses \u2014 Fursan Project',
+      tAr: '\u0645\u0634\u0631\u0648\u0639 \u0628\u064A\u0648\u062A \u062A\u0644\u0627\u0644-\u0627\u0644\u0641\u0631\u0633\u0627\u0646',
+      oldEn: 'FURSAN Residential Complex',
+      oldAr: '\u0645\u062C\u0645\u0639 \u0627\u0644\u0641\u0631\u0633\u0627\u0646 \u0627\u0644\u0633\u0643\u0646\u064A'
+    };
+    var TRAX = {
+      href: 'https://shop.trax-store.workers.dev/',
+      img: './TRAX-STORE.png',
+      catEn: 'Digital Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u0631\u0642\u0645\u064A',
+      tEn: 'TRAX \u2014 Sportswear Store & Android App',
+      tAr: '\u062A\u0631\u0627\u0643\u0633 \u2014 \u0645\u062A\u062C\u0631 \u0645\u0644\u0627\u0628\u0633 \u0631\u064A\u0627\u0636\u064A\u0629 \u0648\u062A\u0637\u0628\u064A\u0642 \u0623\u0646\u062F\u0631\u0648\u064A\u062F',
+      dEn: 'Personal side project: my own sportswear brand, with a live online store and an Android app in closed testing on Google Play.',
+      dAr: '\u0645\u0634\u0631\u0648\u0639 \u062C\u0627\u0646\u0628\u064A \u0634\u062E\u0635\u064A: \u0628\u0631\u0627\u0646\u062F\u064A \u0627\u0644\u062E\u0627\u0635 \u0644\u0644\u0645\u0644\u0627\u0628\u0633 \u0627\u0644\u0631\u064A\u0627\u0636\u064A\u0629\u060C \u0628\u0645\u062A\u062C\u0631 \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0645\u0628\u0627\u0634\u0631 \u0648\u062A\u0637\u0628\u064A\u0642 \u0623\u0646\u062F\u0631\u0648\u064A\u062F \u0641\u064A \u0645\u0631\u062D\u0644\u0629 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0645\u063A\u0644\u0642 \u0639\u0644\u0649 \u062C\u0648\u062C\u0644 \u0628\u0644\u0627\u064A.',
+      vEn: 'Visit the store \u2192',
+      vAr: '\u0632\u064A\u0627\u0631\u0629 \u0627\u0644\u0645\u062A\u062C\u0631 \u2190'
+    };
+    var traxCard = document.querySelector('.pf-pcard[data-k="trax"]');
+    var rasdCard = null;
+    Array.prototype.forEach.call(document.querySelectorAll('.pf-pcard'), function (c) {
+      if (c.getAttribute('data-k') === 'trax') return;
+      var h = c.querySelector('.pf-info h4');
+      var title = h ? h.textContent.trim() : '';
+      if (!rasdCard && (title.indexOf('Alrasd') === 0 || title.indexOf('\u0631\u0635\u062F') === 0)) rasdCard = c;
+    });
+    if (rasdCard) {
+      if (!traxCard) {
+        traxCard = rasdCard.cloneNode(true);
+        traxCard.setAttribute('data-k', 'trax');
+        var tthumb = traxCard.querySelector('.pf-thumb');
+        if (tthumb) tthumb.className = 'pf-thumb';
+        var timg = traxCard.querySelector('img');
+        if (timg) {
+          timg.setAttribute('src', TRAX.img);
+          timg.setAttribute('loading', 'lazy');
+          timg.setAttribute('alt', ar ? '\u0648\u0627\u062C\u0647\u0629 \u0645\u062A\u062C\u0631 \u062A\u0631\u0627\u0643\u0633' : 'TRAX online store home page');
+        }
+        rasdCard.parentNode.insertBefore(traxCard, rasdCard);
+      }
+      if (traxCard.getAttribute('href') !== TRAX.href) traxCard.setAttribute('href', TRAX.href);
+      traxCard.setAttribute('target', '_blank');
+      traxCard.setAttribute('rel', 'noreferrer');
+      setText(traxCard.querySelector('.pf-cat'), ar ? TRAX.catAr : TRAX.catEn);
+      setText(traxCard.querySelector('.pf-info h4'), ar ? TRAX.tAr : TRAX.tEn);
+      setText(traxCard.querySelector('.pf-info p:not(.pf-prole)'), ar ? TRAX.dAr : TRAX.dEn);
+      setText(traxCard.querySelector('.pf-view'), ar ? TRAX.vAr : TRAX.vEn);
+    }
 
     decorate();
   }
