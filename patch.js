@@ -221,6 +221,9 @@
     }
   ];
 
+  /* owner-supplied cover photo for the Tilal Houses (Fursan) card only */
+  var FUR_COVER = './TILAL-COVER.jpg';
+
   var FURSAN = {
     tEn: 'Tilal Houses \u2014 Fursan Project',
     tAr: '\u0645\u0634\u0631\u0648\u0639 \u0628\u064A\u0648\u062A \u062A\u0644\u0627\u0644-\u0627\u0644\u0641\u0631\u0633\u0627\u0646',
@@ -414,6 +417,11 @@
         if (t === FURSAN.tEn || t === FURSAN.tAr || t === FURSAN.oldEn || t === FURSAN.oldAr) {
           if (c.style.order !== '-1') c.style.order = '-1';
           setText(h, ar ? FURSAN.tAr : FURSAN.tEn);
+          var fim = c.querySelector('.pf-thumb img');
+          if (fim && fim.getAttribute('src') !== FUR_COVER) {
+            fim.removeAttribute('srcset');
+            fim.setAttribute('src', FUR_COVER);
+          }
         } else if (t.indexOf('Alrasd') === 0 || t.indexOf('\u0631\u0635\u062F') === 0 ||
                    t.indexOf('Jinaey') === 0 || t.indexOf('\u062C\u0646\u0627\u0626\u064A') === 0) {
           if (c.style.order !== '2') c.style.order = '2';
