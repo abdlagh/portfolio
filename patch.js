@@ -104,7 +104,7 @@
   }
 
   /* ---------- opening sound with mute ---------- */
-  var SOUND_SRC = './portfolio-voiceover.mp3';
+  var SOUND_SRC = './portfolio-voiceover.mp3?v=2';
   var sndBtn = document.createElement('button');
   sndBtn.type = 'button';
   sndBtn.className = 'pf-snd';
