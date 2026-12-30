@@ -224,6 +224,52 @@
   /* owner-supplied cover photo for the Tilal Houses (Fursan) card only */
   var FUR_COVER = './TILAL-COVER.jpg';
 
+  /* Behance project: Exterior design of "Beit Alwatan", New Damietta */
+  var BEIT = {
+    tEn: 'Exterior Design \u2014 "Beit Alwatan", New Damietta',
+    tAr: '\u062A\u0635\u0645\u064A\u0645 \u0648\u0627\u062C\u0647\u0627\u062A \u2014 \u0628\u064A\u062A \u0627\u0644\u0648\u0637\u0646\u060C \u062F\u0645\u064A\u0627\u0637 \u0627\u0644\u062C\u062F\u064A\u062F\u0629',
+    catEn: '3D Visualization', catAr: '\u062A\u0635\u0648\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F',
+    dEn: 'Exterior design and visualization of a residential building in the Beit Alwatan project, New Damietta.',
+    dAr: '\u062A\u0635\u0645\u064A\u0645 \u0627\u0644\u0648\u0627\u062C\u0647\u0627\u062A \u0627\u0644\u062E\u0627\u0631\u062C\u064A\u0629 \u0648\u0625\u0638\u0647\u0627\u0631 \u0645\u0639\u0645\u0627\u0631\u064A \u0644\u0645\u0628\u0646\u0649 \u0633\u0643\u0646\u064A \u0641\u064A \u0645\u0634\u0631\u0648\u0639 \u0628\u064A\u062A \u0627\u0644\u0648\u0637\u0646 \u0628\u062F\u0645\u064A\u0627\u0637 \u0627\u0644\u062C\u062F\u064A\u062F\u0629.',
+    imgs: ['./BEIT-1.jpg', './BEIT-2.jpg', './BEIT-3.jpg', './BEIT-4.jpg', './BEIT-5.jpg', './BEIT-6.jpg'],
+    vEn: 'View gallery \u2192', vAr: '\u0639\u0631\u0636 \u0627\u0644\u0645\u0639\u0631\u0636 \u2190'
+  };
+  var pfBeitIdx = 0;
+  function pfBeitShow(i) {
+    var img = document.getElementById('pf-beit-img');
+    if (!img) return;
+    pfBeitIdx = (i + BEIT.imgs.length) % BEIT.imgs.length;
+    img.src = BEIT.imgs[pfBeitIdx];
+    img.alt = 'Beit Alwatan exterior design ' + (pfBeitIdx + 1);
+  }
+  function openBeit(start) {
+    var ov = document.getElementById('pf-beit-lb');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'pf-beit-lb';
+      ov.setAttribute('style', 'position:fixed;inset:0;z-index:99999;background:rgba(4,9,17,.95);display:flex;align-items:center;justify-content:center;padding:24px');
+      ov.innerHTML = '<img id="pf-beit-img" alt="" style="max-width:92vw;max-height:86vh;object-fit:contain;border:1px solid rgba(201,169,110,.4)">' +
+        '<button id="pf-beit-prev" aria-label="Previous image" style="position:absolute;inset-inline-start:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8249;</button>' +
+        '<button id="pf-beit-next" aria-label="Next image" style="position:absolute;inset-inline-end:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8250;</button>' +
+        '<button id="pf-beit-close" aria-label="Close gallery" style="position:absolute;top:18px;inset-inline-end:22px;background:transparent;color:#e8d3a5;border:1px solid #22344f;font-size:18px;width:38px;height:38px;border-radius:50%;cursor:pointer">&#215;</button>';
+      document.body.appendChild(ov);
+      ov.addEventListener('click', function (e) {
+        var id = e.target && e.target.id;
+        if (id === 'pf-beit-next') pfBeitShow(pfBeitIdx + 1);
+        else if (id === 'pf-beit-prev') pfBeitShow(pfBeitIdx - 1);
+        else if (id === 'pf-beit-close' || e.target === ov) ov.remove();
+      });
+      document.addEventListener('keydown', function (e) {
+        var box = document.getElementById('pf-beit-lb');
+        if (!box) return;
+        if (e.key === 'Escape') box.remove();
+        else if (e.key === 'ArrowRight') pfBeitShow(pfBeitIdx + 1);
+        else if (e.key === 'ArrowLeft') pfBeitShow(pfBeitIdx - 1);
+      });
+    }
+    pfBeitShow(start || 0);
+  }
+
   var FURSAN = {
     tEn: 'Tilal Houses \u2014 Fursan Project',
     tAr: '\u0645\u0634\u0631\u0648\u0639 \u0628\u064A\u0648\u062A \u062A\u0644\u0627\u0644-\u0627\u0644\u0641\u0631\u0633\u0627\u0646',
@@ -414,8 +460,13 @@
         var h = c.querySelector('.pf-info h4');
         var t = h ? h.textContent.trim() : '';
         if (c.getAttribute('data-k') === 'trax') { if (c.style.order !== '0') c.style.order = '0'; return; }
+        var catEl = c.querySelector('.pf-cat');
+        var catTx = catEl ? catEl.textContent.trim() : '';
+        if (catTx === 'Technical Documentation' || catTx === '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A') {
+          if (c.style.order !== '-2') c.style.order = '-2';
+        }
         if (t === FURSAN.tEn || t === FURSAN.tAr || t === FURSAN.oldEn || t === FURSAN.oldAr) {
-          if (c.style.order !== '-1') c.style.order = '-1';
+          if (c.style.order !== '-3') c.style.order = '-3';
           setText(h, ar ? FURSAN.tAr : FURSAN.tEn);
           var fim = c.querySelector('.pf-thumb img');
           if (fim && fim.getAttribute('src') !== FUR_COVER) {
@@ -427,6 +478,47 @@
           if (c.style.order !== '2') c.style.order = '2';
         }
       });
+    }
+
+    /* Beit Alwatan project card (his Behance project), placed after the
+       technical-documentation cards and before the rest of the projects. */
+    var beitCard = document.querySelector('.pf-pcard[data-k="beit"]');
+    var beitDonor = null;
+    Array.prototype.forEach.call(document.querySelectorAll('.pf-pgrid .pf-pcard'), function (c) {
+      if (beitDonor || c.getAttribute('data-k') === 'beit') return;
+      var cat = c.querySelector('.pf-cat');
+      var ct = cat ? cat.textContent.trim() : '';
+      if (ct === 'Technical Documentation' || ct === '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A') beitDonor = c;
+    });
+    if (!beitCard && beitDonor) {
+      beitCard = beitDonor.cloneNode(true);
+      beitCard.setAttribute('data-k', 'beit');
+      beitCard.removeAttribute('href');
+      beitCard.style.cursor = 'pointer';
+      var brole = beitCard.querySelector('.pf-prole');
+      if (brole) brole.remove();
+      var bimg = beitCard.querySelector('.pf-thumb img');
+      if (bimg) {
+        bimg.removeAttribute('srcset');
+        bimg.setAttribute('src', BEIT.imgs[0]);
+        bimg.setAttribute('loading', 'lazy');
+        bimg.setAttribute('alt', ar ? '\u0628\u064A\u062A \u0627\u0644\u0648\u0637\u0646 \u2014 \u062F\u0645\u064A\u0627\u0637 \u0627\u0644\u062C\u062F\u064A\u062F\u0629' : 'Beit Alwatan exterior design, New Damietta');
+      }
+      var bcnt = beitCard.querySelector('.pf-count');
+      if (bcnt) setText(bcnt, ar ? '\u0666 \u0635\u0648\u0631' : '6 images');
+      beitDonor.parentNode.insertBefore(beitCard, beitDonor.nextSibling);
+      beitCard.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openBeit(0);
+      });
+    }
+    if (beitCard) {
+      if (beitCard.style.order !== '-1') beitCard.style.order = '-1';
+      setText(beitCard.querySelector('.pf-cat'), ar ? BEIT.catAr : BEIT.catEn);
+      setText(beitCard.querySelector('.pf-info h4'), ar ? BEIT.tAr : BEIT.tEn);
+      setText(beitCard.querySelector('.pf-info p:not(.pf-prole)'), ar ? BEIT.dAr : BEIT.dEn);
+      setText(beitCard.querySelector('.pf-view'), ar ? BEIT.vAr : BEIT.vEn);
     }
 
     /* The old Fursan name must not survive anywhere else (viewer title,
