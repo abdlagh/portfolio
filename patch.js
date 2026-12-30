@@ -515,6 +515,8 @@
     }
     if (beitCard) {
       if (beitCard.style.order !== '-1') beitCard.style.order = '-1';
+      var bbadge = beitCard.querySelector('.pf-count');
+      if (bbadge) setText(bbadge, ar ? '\u0666 \u0635\u0648\u0631' : '6 images');
       setText(beitCard.querySelector('.pf-cat'), ar ? BEIT.catAr : BEIT.catEn);
       setText(beitCard.querySelector('.pf-info h4'), ar ? BEIT.tAr : BEIT.tEn);
       setText(beitCard.querySelector('.pf-info p:not(.pf-prole)'), ar ? BEIT.dAr : BEIT.dEn);
