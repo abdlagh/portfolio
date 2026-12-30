@@ -229,7 +229,7 @@
     { k: 'mad', tEn: 'Modern Design / Apartment in Madinaty', tAr: '\u062A\u0635\u0645\u064A\u0645 \u0639\u0635\u0631\u064A / \u0634\u0642\u0629 \u2014 \u0645\u062F\u064A\u0646\u062A\u064A', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Modern interior design for an apartment in Madinaty, with full 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A \u0639\u0635\u0631\u064A \u0644\u0634\u0642\u0629 \u0641\u064A \u0645\u062F\u064A\u0646\u062A\u064A\u060C \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0643\u0627\u0645\u0644.',
-      imgs: ['./MADINATY-1.jpg', './MADINATY-2.jpg', './MADINATY-3.jpg', './MADINATY-4.jpg', './MADINATY-5.jpg', './MADINATY-6.jpg', './MADINATY-7.jpg', './MADINATY-8.jpg', './MADINATY-9.jpg'] },
+      imgs: ['./MADINATY-2.jpg', './MADINATY-3.jpg', './MADINATY-4.jpg', './MADINATY-5.jpg', './MADINATY-9.jpg', './MADINATY-1.jpg', './MADINATY-6.jpg', './MADINATY-7.jpg', './MADINATY-8.jpg'] },
     { k: 'kit', tEn: 'Kitchen', tAr: '\u0645\u0637\u0628\u062E', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Modern kitchen design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0645\u0637\u0628\u062E \u0639\u0635\u0631\u064A \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
