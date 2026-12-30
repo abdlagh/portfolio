@@ -226,39 +226,39 @@
 
   /* More of his Behance projects, added 2026-12-30 on his pick */
   var NEWP = [
-    { tEn: 'Modern Design / Apartment in Madinaty', tAr: '\u062A\u0635\u0645\u064A\u0645 \u0639\u0635\u0631\u064A / \u0634\u0642\u0629 \u2014 \u0645\u062F\u064A\u0646\u062A\u064A', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'mad', tEn: 'Modern Design / Apartment in Madinaty', tAr: '\u062A\u0635\u0645\u064A\u0645 \u0639\u0635\u0631\u064A / \u0634\u0642\u0629 \u2014 \u0645\u062F\u064A\u0646\u062A\u064A', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Modern interior design for an apartment in Madinaty, with full 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A \u0639\u0635\u0631\u064A \u0644\u0634\u0642\u0629 \u0641\u064A \u0645\u062F\u064A\u0646\u062A\u064A\u060C \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0643\u0627\u0645\u0644.',
       imgs: ['./MADINATY-1.jpg', './MADINATY-2.jpg', './MADINATY-3.jpg', './MADINATY-4.jpg', './MADINATY-5.jpg', './MADINATY-6.jpg', './MADINATY-7.jpg', './MADINATY-8.jpg', './MADINATY-9.jpg'] },
-    { tEn: 'Kitchen', tAr: '\u0645\u0637\u0628\u062E', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'kit', tEn: 'Kitchen', tAr: '\u0645\u0637\u0628\u062E', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Modern kitchen design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0645\u0637\u0628\u062E \u0639\u0635\u0631\u064A \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./KITCHEN-1.jpg'] },
-    { tEn: 'Modern Bedroom', tAr: '\u063A\u0631\u0641\u0629 \u0646\u0648\u0645 \u0639\u0635\u0631\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'bed', tEn: 'Modern Bedroom', tAr: '\u063A\u0631\u0641\u0629 \u0646\u0648\u0645 \u0639\u0635\u0631\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Modern bedroom design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u063A\u0631\u0641\u0629 \u0646\u0648\u0645 \u0639\u0635\u0631\u064A\u0629 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./BEDROOM-1.jpg', './BEDROOM-2.jpg'] },
-    { tEn: 'Bathroom', tAr: '\u062D\u0645\u0627\u0645', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'bath', tEn: 'Bathroom', tAr: '\u062D\u0645\u0627\u0645', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Bathroom design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u062D\u0645\u0627\u0645 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./BATHROOM-1.jpg', './BATHROOM-2.jpg'] },
-    { tEn: 'Living Room', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0661)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'liv1', tEn: 'Living Room', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0661)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Living room design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./LIVING1-1.jpg', './LIVING1-2.jpg'] },
-    { tEn: 'Living Room (2)', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0662)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'liv2', tEn: 'Living Room (2)', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0662)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'A second living room design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 \u062B\u0627\u0646\u064D \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./LIVING2-1.jpg'] },
-    { tEn: '2D Design of an Apartment', tAr: '\u062A\u0635\u0645\u064A\u0645 \u062B\u0646\u0627\u0626\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0644\u0634\u0642\u0629', catEn: 'Technical Documentation', catAr: '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A',
+    { k: 'plan', tEn: '2D Design of an Apartment', tAr: '\u062A\u0635\u0645\u064A\u0645 \u062B\u0646\u0627\u0626\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0644\u0634\u0642\u0629', catEn: 'Technical Documentation', catAr: '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A',
       dEn: '2D apartment layout drawings.',
       dAr: '\u0645\u062E\u0637\u0637\u0627\u062A \u062B\u0646\u0627\u0626\u064A\u0629 \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0644\u0634\u0642\u0629.',
       imgs: ['./PLAN2D-1.jpg'] },
-    { tEn: 'Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'ph1', tEn: 'Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Pharmacy interior design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u064A\u062F\u0644\u064A\u0629 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./PHARMACY-1.jpg'] },
-    { tEn: 'Classy Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+    { k: 'ph2', tEn: 'Classy Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
       dEn: 'Classic-style pharmacy interior design with 3D visualization.',
       dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u064A\u062F\u0644\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
       imgs: ['./PHARMACY2-1.jpg'] }
@@ -565,6 +565,7 @@
     }
 
     /* Additional Behance project cards, in the order he picked */
+    Array.prototype.forEach.call(document.querySelectorAll('.pf-pcard[data-k="undefined"]'), function (bad) { bad.remove(); });
     var newpAnchor = beitCard || beitDonor;
     NEWP.forEach(function (np) {
       var card = document.querySelector('.pf-pcard[data-k="' + np.k + '"]');
