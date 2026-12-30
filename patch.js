@@ -582,7 +582,8 @@
         if (im) { im.removeAttribute('srcset'); im.setAttribute('loading', 'lazy'); }
         var bd = card.querySelector('.pf-count');
         if (bd) setText(bd, (ar ? '\u0669 \u0635\u0648\u0631' : '') );
-        if (newpAnchor && newpAnchor.parentNode) newpAnchor.parentNode.insertBefore(card, newpAnchor.nextSibling);
+        var gridEl = document.querySelector('.pf-pgrid');
+        if (gridEl) gridEl.appendChild(card);
         else don.parentNode.insertBefore(card, don.nextSibling);
         newpAnchor = card;
         card.addEventListener('click', function (e) {
