@@ -224,6 +224,46 @@
   /* owner-supplied cover photo for the Tilal Houses (Fursan) card only */
   var FUR_COVER = './TILAL-COVER.jpg';
 
+  /* More of his Behance projects, added 2026-12-30 on his pick */
+  var NEWP = [
+    { tEn: 'Modern Design / Apartment in Madinaty', tAr: '\u062A\u0635\u0645\u064A\u0645 \u0639\u0635\u0631\u064A / \u0634\u0642\u0629 \u2014 \u0645\u062F\u064A\u0646\u062A\u064A', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Modern interior design for an apartment in Madinaty, with full 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A \u0639\u0635\u0631\u064A \u0644\u0634\u0642\u0629 \u0641\u064A \u0645\u062F\u064A\u0646\u062A\u064A\u060C \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0643\u0627\u0645\u0644.',
+      imgs: ['./MADINATY-1.jpg', './MADINATY-2.jpg', './MADINATY-3.jpg', './MADINATY-4.jpg', './MADINATY-5.jpg', './MADINATY-6.jpg', './MADINATY-7.jpg', './MADINATY-8.jpg', './MADINATY-9.jpg'] },
+    { tEn: 'Kitchen', tAr: '\u0645\u0637\u0628\u062E', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Modern kitchen design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u0645\u0637\u0628\u062E \u0639\u0635\u0631\u064A \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./KITCHEN-1.jpg'] },
+    { tEn: 'Modern Bedroom', tAr: '\u063A\u0631\u0641\u0629 \u0646\u0648\u0645 \u0639\u0635\u0631\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Modern bedroom design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u063A\u0631\u0641\u0629 \u0646\u0648\u0645 \u0639\u0635\u0631\u064A\u0629 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./BEDROOM-1.jpg', './BEDROOM-2.jpg'] },
+    { tEn: 'Bathroom', tAr: '\u062D\u0645\u0627\u0645', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Bathroom design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u062D\u0645\u0627\u0645 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./BATHROOM-1.jpg', './BATHROOM-2.jpg'] },
+    { tEn: 'Living Room', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0661)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Living room design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./LIVING1-1.jpg', './LIVING1-2.jpg'] },
+    { tEn: 'Living Room (2)', tAr: '\u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 (\u0662)', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'A second living room design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u0627\u0644\u0629 \u0645\u0639\u064A\u0634\u0629 \u062B\u0627\u0646\u064D \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./LIVING2-1.jpg'] },
+    { tEn: '2D Design of an Apartment', tAr: '\u062A\u0635\u0645\u064A\u0645 \u062B\u0646\u0627\u0626\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0644\u0634\u0642\u0629', catEn: 'Technical Documentation', catAr: '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A',
+      dEn: '2D apartment layout drawings.',
+      dAr: '\u0645\u062E\u0637\u0637\u0627\u062A \u062B\u0646\u0627\u0626\u064A\u0629 \u0627\u0644\u0623\u0628\u0639\u0627\u062F \u0644\u0634\u0642\u0629.',
+      imgs: ['./PLAN2D-1.jpg'] },
+    { tEn: 'Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Pharmacy interior design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u064A\u062F\u0644\u064A\u0629 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./PHARMACY-1.jpg'] },
+    { tEn: 'Classy Pharmacy', tAr: '\u0635\u064A\u062F\u0644\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643', catEn: 'Interior Design', catAr: '\u062A\u0635\u0645\u064A\u0645 \u062F\u0627\u062E\u0644\u064A',
+      dEn: 'Classic-style pharmacy interior design with 3D visualization.',
+      dAr: '\u062A\u0635\u0645\u064A\u0645 \u0635\u064A\u062F\u0644\u064A\u0629 \u0643\u0644\u0627\u0633\u064A\u0643 \u0645\u0646 \u0627\u0644\u062F\u0627\u062E\u0644 \u0628\u0625\u0638\u0647\u0627\u0631 \u062B\u0644\u0627\u062B\u064A \u0627\u0644\u0623\u0628\u0639\u0627\u062F.',
+      imgs: ['./PHARMACY2-1.jpg'] }
+  ];
+
   /* Behance project: Exterior design of "Beit Alwatan", New Damietta */
   var BEIT = {
     tEn: 'Exterior Design \u2014 "Beit Alwatan", New Damietta',
@@ -234,40 +274,41 @@
     imgs: ['./BEIT-1.jpg', './BEIT-2.jpg', './BEIT-3.jpg', './BEIT-4.jpg', './BEIT-5.jpg', './BEIT-6.jpg'],
     vEn: 'View gallery \u2192', vAr: '\u0639\u0631\u0636 \u0627\u0644\u0645\u0639\u0631\u0636 \u2190'
   };
-  var pfBeitIdx = 0;
-  function pfBeitShow(i) {
-    var img = document.getElementById('pf-beit-img');
+  var pfGal = BEIT.imgs, pfGalIdx = 0;
+  function pfGalShow(i) {
+    var img = document.getElementById('pf-gal-img');
     if (!img) return;
-    pfBeitIdx = (i + BEIT.imgs.length) % BEIT.imgs.length;
-    img.src = BEIT.imgs[pfBeitIdx];
-    img.alt = 'Beit Alwatan exterior design ' + (pfBeitIdx + 1);
+    pfGalIdx = (i + pfGal.length) % pfGal.length;
+    img.src = pfGal[pfGalIdx];
+    img.alt = 'Project image ' + (pfGalIdx + 1);
   }
-  function openBeit(start) {
-    var ov = document.getElementById('pf-beit-lb');
+  function openGal(arr, start) {
+    if (arr && arr.length) pfGal = arr;
+    var ov = document.getElementById('pf-gal-lb');
     if (!ov) {
       ov = document.createElement('div');
-      ov.id = 'pf-beit-lb';
+      ov.id = 'pf-gal-lb';
       ov.setAttribute('style', 'position:fixed;inset:0;z-index:99999;background:rgba(4,9,17,.95);display:flex;align-items:center;justify-content:center;padding:24px');
-      ov.innerHTML = '<img id="pf-beit-img" alt="" style="max-width:92vw;max-height:86vh;object-fit:contain;border:1px solid rgba(201,169,110,.4)">' +
-        '<button id="pf-beit-prev" aria-label="Previous image" style="position:absolute;inset-inline-start:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8249;</button>' +
-        '<button id="pf-beit-next" aria-label="Next image" style="position:absolute;inset-inline-end:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8250;</button>' +
-        '<button id="pf-beit-close" aria-label="Close gallery" style="position:absolute;top:18px;inset-inline-end:22px;background:transparent;color:#e8d3a5;border:1px solid #22344f;font-size:18px;width:38px;height:38px;border-radius:50%;cursor:pointer">&#215;</button>';
+      ov.innerHTML = '<img id="pf-gal-img" alt="" style="max-width:92vw;max-height:86vh;object-fit:contain;border:1px solid rgba(201,169,110,.4)">' +
+        '<button id="pf-gal-prev" aria-label="Previous image" style="position:absolute;inset-inline-start:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8249;</button>' +
+        '<button id="pf-gal-next" aria-label="Next image" style="position:absolute;inset-inline-end:24px;top:50%;transform:translateY(-50%);background:rgba(10,20,36,.85);color:#e8d3a5;border:1px solid #22344f;font-size:26px;width:46px;height:46px;border-radius:50%;cursor:pointer">&#8250;</button>' +
+        '<button id="pf-gal-close" aria-label="Close gallery" style="position:absolute;top:18px;inset-inline-end:22px;background:transparent;color:#e8d3a5;border:1px solid #22344f;font-size:18px;width:38px;height:38px;border-radius:50%;cursor:pointer">&#215;</button>';
       document.body.appendChild(ov);
       ov.addEventListener('click', function (e) {
         var id = e.target && e.target.id;
-        if (id === 'pf-beit-next') pfBeitShow(pfBeitIdx + 1);
-        else if (id === 'pf-beit-prev') pfBeitShow(pfBeitIdx - 1);
-        else if (id === 'pf-beit-close' || e.target === ov) ov.remove();
+        if (id === 'pf-gal-next') pfGalShow(pfGalIdx + 1);
+        else if (id === 'pf-gal-prev') pfGalShow(pfGalIdx - 1);
+        else if (id === 'pf-gal-close' || e.target === ov) ov.remove();
       });
       document.addEventListener('keydown', function (e) {
-        var box = document.getElementById('pf-beit-lb');
+        var box = document.getElementById('pf-gal-lb');
         if (!box) return;
         if (e.key === 'Escape') box.remove();
-        else if (e.key === 'ArrowRight') pfBeitShow(pfBeitIdx + 1);
-        else if (e.key === 'ArrowLeft') pfBeitShow(pfBeitIdx - 1);
+        else if (e.key === 'ArrowRight') pfGalShow(pfGalIdx + 1);
+        else if (e.key === 'ArrowLeft') pfGalShow(pfGalIdx - 1);
       });
     }
-    pfBeitShow(start || 0);
+    pfGalShow(start || 0);
   }
 
   var FURSAN = {
@@ -459,7 +500,7 @@
       Array.prototype.forEach.call(pgrid.querySelectorAll('.pf-pcard'), function (c) {
         var h = c.querySelector('.pf-info h4');
         var t = h ? h.textContent.trim() : '';
-        if (c.getAttribute('data-k') === 'trax') { if (c.style.order !== '0') c.style.order = '0'; return; }
+        if (c.getAttribute('data-k') === 'trax') { if (c.style.order !== '1') c.style.order = '1'; return; }
         var catEl = c.querySelector('.pf-cat');
         var catTx = catEl ? catEl.textContent.trim() : '';
         if (catTx === 'Technical Documentation' || catTx === '\u0627\u0644\u062A\u0648\u062B\u064A\u0642 \u0627\u0644\u0641\u0646\u064A') {
@@ -510,7 +551,7 @@
       beitCard.addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
-        openBeit(0);
+        openGal(BEIT.imgs, 0);
       });
     }
     if (beitCard) {
@@ -522,6 +563,44 @@
       setText(beitCard.querySelector('.pf-info p:not(.pf-prole)'), ar ? BEIT.dAr : BEIT.dEn);
       setText(beitCard.querySelector('.pf-view'), ar ? BEIT.vAr : BEIT.vEn);
     }
+
+    /* Additional Behance project cards, in the order he picked */
+    var newpAnchor = beitCard || beitDonor;
+    NEWP.forEach(function (np) {
+      var card = document.querySelector('.pf-pcard[data-k="' + np.k + '"]');
+      if (!card) {
+        var don = beitDonor || document.querySelector('.pf-pgrid .pf-pcard');
+        if (!don) return;
+        card = don.cloneNode(true);
+        card.setAttribute('data-k', np.k);
+        card.removeAttribute('href');
+        card.style.cursor = 'pointer';
+        var rl = card.querySelector('.pf-prole');
+        if (rl) rl.remove();
+        var im = card.querySelector('.pf-thumb img');
+        if (im) { im.removeAttribute('srcset'); im.setAttribute('loading', 'lazy'); }
+        var bd = card.querySelector('.pf-count');
+        if (bd) setText(bd, (ar ? '\u0669 \u0635\u0648\u0631' : '') );
+        if (newpAnchor && newpAnchor.parentNode) newpAnchor.parentNode.insertBefore(card, newpAnchor.nextSibling);
+        else don.parentNode.insertBefore(card, don.nextSibling);
+        newpAnchor = card;
+        card.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          openGal(np.imgs, 0);
+        });
+      }
+      if (card.style.order !== '0') card.style.order = '0';
+      var im2 = card.querySelector('.pf-thumb img');
+      if (im2 && im2.getAttribute('src') !== np.imgs[0]) { im2.removeAttribute('srcset'); im2.setAttribute('src', np.imgs[0]); }
+      var n = np.imgs.length;
+      var bd2 = card.querySelector('.pf-count');
+      if (bd2) setText(bd2, ar ? (n + ' \u0635\u0648\u0631') : (n + (n === 1 ? ' image' : ' images')));
+      setText(card.querySelector('.pf-cat'), ar ? np.catAr : np.catEn);
+      setText(card.querySelector('.pf-info h4'), ar ? np.tAr : np.tEn);
+      setText(card.querySelector('.pf-info p:not(.pf-prole)'), ar ? np.dAr : np.dEn);
+      setText(card.querySelector('.pf-view'), ar ? '\u0639\u0631\u0636 \u0627\u0644\u0645\u0639\u0631\u0636 \u2190' : 'View gallery \u2192');
+    });
 
     /* The old Fursan name must not survive anywhere else (viewer title,
        captions): replace exact matches only. */
